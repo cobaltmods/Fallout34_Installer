@@ -36,12 +36,12 @@ See requirements
 | [FO4 - Mod Configuration Menu](https://www.nexusmods.com/fallout4/mods/21497) | Required |
 | [FO4 - Screen Space Reflections (SSR) Fixes by Cobalt](https://www.nexusmods.com/fallout4/mods/110081) | Required |
 | [FO4 - Workshop Framework](https://www.nexusmods.com/fallout4/mods/35004) | Required |
+| [FO4 - Reshade](https://reshade.me/) | Required (with addon support) (empty is fine) |
 | [FNV - Interior Lighting Overhaul](https://www.nexusmods.com/newvegas/mods/35794?tab=files) | Required |
 | [FNV - Mesh Improvement Mod](https://www.nexusmods.com/newvegas/mods/74295) | Required |
 | [FO3 - ATMOS Interior lighting overhaul](https://www.nexusmods.com/fallout3/mods/25911) | Required |
 | [FO3 - DC Interiors](https://www.nexusmods.com/fallout3/mods/5573) | Required |
 | [FO3 - Street Lights](https://www.nexusmods.com/fallout3/mods/8069?tab=files) | Required |
-| [Reshade](https://reshade.me/) | Required (with addon support) (empty is fine) |
 
 ### Optional but recommended mods
 
