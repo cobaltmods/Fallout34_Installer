@@ -27,7 +27,7 @@ See requirements
 | --- | --- |
 | [FO4 - Address Library for F4SE Plugins](https://www.nexusmods.com/fallout4/mods/47327) | Required |
 | [FO4 - Backpacks of the Commonwealth](https://www.nexusmods.com/fallout4/mods/29447) | Required |
-| [FO4 - Buffout 4 NG and VR](https://www.nexusmods.com/fallout4/mods/64880) | Required |
+| FO4 - Buffout/Addictol ([OG Game](https://www.nexusmods.com/fallout4/mods/47359), [NG Game](https://www.nexusmods.com/fallout4/mods/64880), [AE Game](https://www.nexusmods.com/fallout4/mods/84214)) | Required |
 | [FO4 - Extended Dialogue Interface](https://www.nexusmods.com/fallout4/mods/27216) | Required |
 | [FO4 - Fallout 4 Script Extender (F4SE)](https://www.nexusmods.com/fallout4/mods/42147) | Required |
 | [FO4 - FallUI - Inventory](https://www.nexusmods.com/fallout4/mods/48758) | Required (do not use M8rDisablePipboyEffects) |
