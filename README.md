@@ -1,5 +1,18 @@
 # Fallout 34 Installer
 
+<table>
+  <tr>
+    <td width="33%"><a href="media/screenshots/01.webp"><img src="media/screenshots/01.webp" alt="Capital Wasteland" width="100%"></a></td>
+    <td width="33%"><a href="media/screenshots/02.webp"><img src="media/screenshots/02.webp" alt="Little Lamplight" width="100%"></a></td>
+    <td width="33%"><a href="media/screenshots/03.webp"><img src="media/screenshots/03.webp" alt="Novac" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="media/screenshots/04.webp"><img src="media/screenshots/04.webp" alt="DC ruins" width="100%"></a></td>
+    <td width="33%"><a href="media/screenshots/05.webp"><img src="media/screenshots/05.webp" alt="Zion canyon" width="100%"></a></td>
+    <td width="33%"><a href="media/screenshots/06.webp"><img src="media/screenshots/06.webp" alt="DC metro" width="100%"></a></td>
+  </tr>
+</table>
+
 ## Intro
 
 Fallout 3 and New Vegas are now playable inside of Fallout 4, alongside Fallout 4.
