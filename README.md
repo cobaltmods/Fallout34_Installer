@@ -2,14 +2,14 @@
 
 <table>
   <tr>
-    <td width="33%"><a href="media/screenshots/01.webp?raw=true"><img src="media/screenshots/01.webp" alt="Capital Wasteland" width="100%"></a></td>
-    <td width="33%"><a href="media/screenshots/02.webp?raw=true"><img src="media/screenshots/02.webp" alt="Little Lamplight" width="100%"></a></td>
-    <td width="33%"><a href="media/screenshots/03.webp?raw=true"><img src="media/screenshots/03.webp" alt="Novac" width="100%"></a></td>
+    <td width="33%"><a href="https://raw.githubusercontent.com/cobaltmods/Fallout34_Installer/main/media/screenshots/01.webp"><img src="media/screenshots/01.webp" alt="01" width="100%"></a></td>
+    <td width="33%"><a href="https://raw.githubusercontent.com/cobaltmods/Fallout34_Installer/main/media/screenshots/02.webp"><img src="media/screenshots/02.webp" alt="02" width="100%"></a></td>
+    <td width="33%"><a href="https://raw.githubusercontent.com/cobaltmods/Fallout34_Installer/main/media/screenshots/03.webp"><img src="media/screenshots/03.webp" alt="03" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="media/screenshots/04.webp?raw=true"><img src="media/screenshots/04.webp" alt="DC ruins" width="100%"></a></td>
-    <td width="33%"><a href="media/screenshots/05.webp?raw=true"><img src="media/screenshots/05.webp" alt="Zion canyon" width="100%"></a></td>
-    <td width="33%"><a href="media/screenshots/06.webp?raw=true"><img src="media/screenshots/06.webp" alt="DC metro" width="100%"></a></td>
+    <td width="33%"><a href="https://raw.githubusercontent.com/cobaltmods/Fallout34_Installer/main/media/screenshots/04.webp"><img src="media/screenshots/04.webp" alt="04" width="100%"></a></td>
+    <td width="33%"><a href="https://raw.githubusercontent.com/cobaltmods/Fallout34_Installer/main/media/screenshots/05.webp"><img src="media/screenshots/05.webp" alt="05" width="100%"></a></td>
+    <td width="33%"><a href="https://raw.githubusercontent.com/cobaltmods/Fallout34_Installer/main/media/screenshots/06.webp"><img src="media/screenshots/06.webp" alt="06" width="100%"></a></td>
   </tr>
 </table>
 
